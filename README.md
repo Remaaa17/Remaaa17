@@ -18,3 +18,20 @@
 - **Data engineering:** SQL Server, SSIS, PostgreSQL, Kafka, Flink, Spark, Hadoop HDFS, Airflow
 - **AI and applications:** Python, scikit-learn, FastAPI, LLM APIs
 - **Dashboards and deployment:** Grafana, InfluxDB, Docker
+
+## Experience
+
+- **AI Intern, Violet Programming (Lebanon)**, Nov to Dec 2026. One of 10 interns selected from 140 applicants. Built the Smart Expense Classifier.
+- **Big Data Trainee, National Telecommunication Institute (NTI)**, since Oct 2026.
+- **Data science and AI internships**, 2026: Oasis Infobyte, SaiKet Systems, Syntecxhub and CodeAlpha.
+- **Generative AI Trainee, Digital Egypt Pioneers Initiative (DEPI)**, Apr to Oct 2024.
+
+## Education and certificates
+
+- Bachelor's degree in Artificial Intelligence, Menoufia National University, 2022 to 2026
+- Red Hat System Administration I (RH124), Dec 2026
+- Introducing Generative AI with AWS, Udacity, Jul 2025
+
+## Contact
+
+Open to on-site, hybrid and remote work. Reach me on [LinkedIn](https://www.linkedin.com/in/reem-osama-ai/).
