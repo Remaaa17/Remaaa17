@@ -1,6 +1,6 @@
 # Reem Osama
 
-**AI Engineer & Data Engineer.** I build AI applications, and the data pipelines and warehouses behind them.
+**Junior AI/ML Engineer.** I build AI applications, and the data pipelines and warehouses behind them.
 
 ## Selected work
 
